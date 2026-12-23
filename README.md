@@ -39,9 +39,9 @@
 
 ## 🧠 Overview
 
-**ArkWallet** is a **high-load token trading platform** built as a mini-app for Telegram. It simulates a full-featured trading ecosystem with real-time order matching, balance snapshots, candle aggregation, an automated market-making system, an in-app mail inbox with rewards, a gift system, global goals, and built-in performance & observability tooling.
+**ArkWallet** is a **high-load token trading simulator** built as a Telegram mini-app. It provides a controlled environment for studying investment mechanics and exchange operations, including order placement, matching, price formation, portfolio management, and market-making, supported by production-grade backend infrastructure.
 
-> **Key Objective:** Demonstrate production-ready architecture, clean code principles, and deep understanding of distributed systems — not just a working prototype.
+> **Key Objective:** To provide a structured learning environment for developing familiarity with investment instruments and exchange workflows through realistic simulation, while applying rigorous software engineering and distributed-systems practices.
 
 ---
 
